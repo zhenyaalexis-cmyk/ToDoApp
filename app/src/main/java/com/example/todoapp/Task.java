@@ -15,5 +15,7 @@ public class Task {
     public void setId(long id) { this.id = id; }
     public String getText() { return text; }
     public boolean isCompleted() { return completed; }
+    // test
+    
     public void setCompleted(boolean completed) { this.completed = completed; }
 }
